@@ -1,0 +1,20 @@
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Base de datos (No subir datos reales de pacientes)
+*.db
+clinica.db
+
+# Carpetas de PyInstaller (El ejecutable no se sube, pesa mucho y se genera localmente)
+build/
+dist/
+*.spec
+
+# Entornos virtuales (si usaras uno)
+venv/
+env/
+
+# Archivos de sistema
+.DS_Store
+.env
